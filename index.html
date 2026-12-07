@@ -1,337 +1,183 @@
-
-
 <!DOCTYPE html>
-
-<html>
+<html lang="ru">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="robots" content="notranslate">
-    <meta name="google" content="notranslate" />
-
-    <!-- Base href -->
-    
-    
-        <base target="_blank">
-    
-
-    <!-- SEO -->
-    <title>Game Making Software - Construct 3</title>
-    <meta name="description" content="The best browser based game making software. Make games, no programming required. Learn how to make games with Construct 3, the free browser game building software." />
-    <link rel="canonical" href="https://editor.construct.net" />
-    <link rel="stylesheet" type="text/css" href="loader/loader.css" />
-    <link rel="modulepreload" href="loader/offlineClient.js" />
-    <link rel="modulepreload" href="loader/loader.js" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
-    <meta name="theme-color" content="#2B2B2B" />
-    <meta http-equiv="content-language" content="en-us">
-	
-    <!-- Web app manifest and page icon -->
-    <link rel="manifest" href="appmanifest.json" />
-    <link rel="icon" type="image/svg+xml" href="https://editor.construct.net/r466-2/media/icon.svg" />
-    <link rel="icon" type="image/png" href="https://editor.construct.net/r466-2/media/icon-512.png" />
-
-    <meta property="fb:app_id" content="1652407751729238" />
-    <meta property="fb:page_id" content="130477053653991" />
-    <meta property="og:url" content="https://editor.construct.net/r466-2/" />
-    <meta property="og:title" content="Construct 3 r466.2 &#9733;&#9733;&#9733;&#9733;&#9733;" />
-    <meta property="og:description" content="Launch Construct 3 r466.2. Make games with the world's easiest browser-based game creator. Try for free now and begin your game development journey." />
-    <meta property="og:image" content="https://editor.construct.net/r466-2/media/og-image-promo.png">
-	
-    <meta property="twitter:account_id" content="150751008" />
-    <meta name="twitter:site" content="@ConstructTeam" />
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:description" content="Launch Construct 3 r466.2. Make games with the world's easiest browser-based game creator. Try for free now and begin your game development journey." />
-    <meta name="twitter:title" content="Construct 3 r466.2 &#9733;&#9733;&#9733;&#9733;&#9733;" />
-    <meta name="twitter:image" content="https://editor.construct.net/r466-2/media/twitter-image.png">
-    <meta name="twitter:image:alt" content="Construct 3 r466.2" />
-
-    <!-- iOS icon tags -->
-    <link rel="apple-touch-icon" sizes="128x128" href="https://editor.construct.net/r466-2/media/icon-128.png">
-    <link rel="apple-touch-icon" sizes="256x256" href="https://editor.construct.net/r466-2/media/icon-256.png">
-    <link rel="apple-touch-icon" sizes="512x512" href="https://editor.construct.net/r466-2/media/icon-512.png">
-
-    <!-- WebCodecs origin trial -->
-    <meta http-equiv="origin-trial" content="Ai1PY2bZdNL5n68M0EKz/Qdm3D4vwaKfv7q4DlRbD+KfiN8RWiKfczqphDgvfh3IxBiVNKNCRergXyT2EMAcCQQAAABXeyJvcmlnaW4iOiJodHRwczovL2VkaXRvci5jb25zdHJ1Y3QubmV0OjQ0MyIsImZlYXR1cmUiOiJXZWJDb2RlY3MiLCJleHBpcnkiOjE2Mzg0MDMxOTl9">
-
-    <!-- Site verification -->
-    <meta name="google-site-verification" content="uMoi7cIe_xfX69pxZF1Lyb6WpczbVN7WgQ6MWHppfKM" />
-	
-	
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How can I make my own game?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Construct 3 is a great tool for making games, especially if you're looking for a user-friendly platform."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How can I make my own mobile games?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Construct 3 is one of the leading game engines for designing, building and publishing mobile games quickly and easily.  It is used by thousands of developers around the world."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How can I make my web/HTML5 games?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "One of the best tools to make HTML5 games that run on the web is Construct 3.  It itself runs in the browser, and makes browser based games!  You can try it for free with no time limits."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is Construct 3?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Construct 3 is a powerful, user-friendly game development platform that allows users to create 2D games without needing extensive programming knowledge. It features a drag-and-drop interface and a robust event system."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the best game engine for beginners?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, Construct 3 is ideal for beginners. Its intuitive interface and comprehensive tutorials make it easy for newcomers to get started with game development."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What types of games can I create with Construct 3?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "With Construct 3, you can create a wide variety of 2D games, including platformers, puzzles, shooters, and more."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do I need to know how to code to use Construct 3?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No coding is required to use Construct 3. The platform uses a visual scripting system, allowing users to create game logic through a graphical interface.  Advanced users can code with Javascript in conjunction with the visual system."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I publish my games made with Construct 3?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, you can publish your games made with Construct 3 on various platforms, including HTML5, iOS, Android, and Windows. The export options are user-friendly and efficient."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a community or support for Construct 3 users?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely! Construct 3 has a vibrant community, forums, and extensive documentation. You can find tutorials, share your projects, and get help from other users."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is there a trial version of Construct 3?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, Construct 3 offers a free trial version that allows you to explore its features and create games with some limitations. You can upgrade to a paid plan for full access."
-      }
-    }
-  ]
-}
-    </script>
-    
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кинетик — конструктор игр</title>
+  <meta name="description" content="Кинетик — браузерный конструктор 2D-игр: сцена, объекты, события и мгновенный предпросмотр." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1C24'/%3E%3Cpath d='M14 40 L32 12 L50 40 Z' fill='none' stroke='%237CFFB2' stroke-width='4'/%3E%3Ccircle cx='32' cy='38' r='6' fill='%23FFB347'/%3E%3C/svg%3E" />
 </head>
-<body role="application">
+<body>
+  <div id="boot">
+    <div class="boot-mark">Кинетик</div>
+    <p>Собираем мастерскую…</p>
+  </div>
 
-	<div id="loadingLogoWrap" class="loadingScreenElem">
-		<svg id="loadingLogo" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" xml:space="preserve">
-	
-			<path opacity="0.5" fill="#2E3339" fill-rule="evenodd" d="M385.292,272.647 c-10.527-6.079-62.014-35.806-72.506-41.862c-1.949-1.125-4.427-0.545-5.676,1.324c-11.021,16.48-29.799,27.331-51.11,27.331 c-33.938,0-61.44-27.514-61.44-61.44c0-33.77,27.346-61.44,61.44-61.44c21.219,0,39.913,10.765,50.949,27.123 c0.053,0.07,0.11,0.135,0.161,0.207c1.247,1.867,3.73,2.448,5.676,1.325c10.498-6.061,61.987-35.789,72.506-41.862 c1.939-1.119,2.637-3.52,1.708-5.498C359.999,73.808,311.448,44.4,256,44.4c-84.819,0-153.601,68.758-153.601,153.6 c0,84.424,68.364,153.6,153.601,153.6c55.276,0,103.732-29.2,130.787-73.015C388.05,276.542,387.373,273.849,385.292,272.647z" clip-rule="evenodd"/>
-			
-			<defs>
-				<g id="loadingLogoBase">
-					<path fill="#A5BAC8" fill-rule="evenodd" d="M256 36.427c-89.234 0-161.573 72.34-161.573 161.572 0 89.233 72.34 161.573 161.573 161.573 89.232 0 161.573-72.34 161.573-161.574 0-89.232-72.34-161.573-161.573-161.573z" clip-rule="evenodd"/>
-					<path class="specularA" fill="#DAE8F7" d="M256 36.427c-59.8 0-112.01 32.488-139.948 80.774l43.2 24.942c1.985 1.146 4.515.52 5.74-1.42l.01-.004C184.04 110.535 217.675 90.48 256 90.48c59.38 0 107.52 48.14 107.52 107.52h54.054c0-89.232-72.342-161.573-161.574-161.573zM166.645 249.59c-2.072 1.196-2.746 3.856-1.52 5.895 19.064 30.07 52.636 50.036 90.875 50.036 59.38 0 107.52-48.14 107.52-107.52H256l-89.355 51.59z"/>
-					<path class="specularB" fill="#DAE8F7" d="M256 36.427c-59.8 0-112.01 32.488-139.948 80.774l43.2 24.942c1.985 1.146 4.515.52 5.74-1.42l.01-.004C184.04 110.535 217.675 90.48 256 90.48c37.95 0 71.284 19.68 90.42 49.373.19.292.39.564.578.863l.01.005c1.225 1.94 3.755 2.567 5.74 1.42l43.197-24.938C368.005 68.917 315.797 36.427 256 36.427zM345.354 249.59L256 198l-89.355 51.59c-2.072 1.196-2.746 3.856-1.52 5.895 19.064 30.07 52.636 50.036 90.875 50.036 38.307 0 71.91-20.05 90.956-50.21 1.09-2.013.414-4.557-1.602-5.72z"/>
-				</g>
-				
-				<clipPath id="loadingLogoMaskBclip">
-						<path class="maskB" fill="blue" d="M305.784 217.54c-7.803 19.863-27.15 33.93-49.784 33.93-29.53 0-53.467-23.94-53.467-53.47 0-29.527 23.938-53.465 53.467-53.465 15.748 0 29.904 6.81 39.69 17.645.106-.082.205-.17.317-.248 3.606-2.525 8.578-1.648 11.103 1.96 1.247 1.866 3.73 2.447 5.676 1.324 10.498-6.06 61.987-35.79 72.506-41.862 2.084-1.203 2.76-3.892 1.495-5.938-2.13-3.69-.966-8.368 2.568-10.662C360.24 64.288 311.375 36.427 256 36.427c-89.234 0-161.573 72.34-161.573 161.573S166.767 359.573 256 359.573c62.644 0 116.96-35.652 143.77-87.77l-93.986-54.264z"/>
-				</clipPath>
-				<clipPath id="loadingLogoMaskAclip">
-					<path class="maskA" clip-path="url(#loadingLogoMaskBclip)" fill="red" d="M385.292 272.647c-10.527-6.08-62.014-35.806-72.506-41.862-1.95-1.125-4.427-.545-5.676 1.324-11.02 16.48-29.8 27.33-51.11 27.33-33.938 0-61.44-27.514-61.44-61.44 0-33.77 27.346-61.44 61.44-61.44 25.697 0 47.704 15.78 56.873 38.176l80.1-46.247C367.604 78.596 315.806 44.4 256 44.4c-84.82 0-153.6 68.758-153.6 153.6 0 84.424 68.363 153.6 153.6 153.6 55.276 0 103.732-29.2 130.787-73.015 1.263-2.043.586-4.736-1.495-5.938z"/>
-				</clipPath>
-				
-				<clipPath id="loadingLogoMaskC1clip">
-					<path class="maskC1" fill-rule="evenodd" d="M187.732 344.397c80.854 37.705 176.963 2.723 214.665-78.13L109.6 129.73c-37.703 80.855-2.724 176.964 78.132 214.665z" clip-rule="evenodd"/>
-				</clipPath>
-				<clipPath id="loadingLogoMaskCclip">
-					<path class="maskC2" clip-path="url(#loadingLogoMaskC1clip)" fill-rule="evenodd" d="M187.732 344.397c80.854 37.705 176.963 2.723 214.665-78.13L109.6 129.73c-37.703 80.855-2.724 176.964 78.132 214.665z" clip-rule="evenodd"/>
-					<path class="maskC3" fill-rule="evenodd" d="M187.732 51.6C106.877 89.305 71.897 185.414 109.6 266.268l292.8-136.534C364.696 48.878 268.586 13.898 187.732 51.6z" clip-rule="evenodd"/>
-				</clipPath>
-				
-			</defs>
-			
-			<g clip-path="url(#loadingLogoMaskCclip)">
-				<g clip-path="url(#loadingLogoMaskAclip)">
-					<use xlink:href="#loadingLogoBase"/>
-				</g>
-			</g>
-			
-			<path class="triangle" fill="none" vector-effect="scaling-stroke" stroke="#00FFDA" stroke-width="17.067" d="M339.826 198.005L394.034 166.707 394.034 229.299z" stroke-linejoin="round"/>
+  <div id="app" class="hidden" aria-hidden="true">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <div class="brand-name">Кинетик</div>
+          <div class="brand-sub" id="project-name">Новый проект</div>
+        </div>
+      </div>
 
-			<g>
-				<path class="number3" fill="#29f3d0" fill-rule="evenodd" d="M467.24 416.59c0-3.534 2.864-6.4 6.398-6.4h27.982c1.55 0 2.46 1.753 1.573 3.022l-8.714 12.448c7.018 3.782 11.788 11.2 11.788 19.73 0 12.372-10.03 22.4-22.4 22.4-7.536 0-14.202-3.72-18.263-9.426-.654-.92-.375-2.213.604-2.778l4.956-2.862c2.204-1.272 4.958-1.118 7.006.395 1.593 1.176 3.563 1.87 5.696 1.87 5.302 0 9.6-4.297 9.6-9.6s-4.298-9.6-9.6-9.6h-6.872c-1.548 0-2.46-1.752-1.573-3.02l8.19-11.7h-14.455c-1.06 0-1.92-.86-1.92-1.92v-2.56z" clip-rule="evenodd"/>
-				<path class="t2" fill="#FFF" fill-rule="evenodd" d="M420.65 419.25c0-3.534 2.864-6.4 6.398-6.4h22.72c1.062 0 1.92.86 1.92 1.92v2.56c0 3.535-2.865 6.4-6.4 6.4h-2.72v33.92c0 3.536-2.865 6.4-6.4 6.4h-4.48c-1.06 0-1.92-.858-1.92-1.92v-38.4h-7.198c-1.06 0-1.92-.858-1.92-1.92v-2.56z" clip-rule="evenodd"/>
-				<path class="c2" fill="#FFF" fill-rule="evenodd" d="M395.063 411.89c5.14 0 9.94 1.462 14.006 3.99.88.548 1.167 1.694.648 2.59l-2.227 3.857c-1.48 2.564-4.53 3.783-7.367 2.936-1.25-.372-2.57-.572-3.94-.572-7.6 0-13.76 6.16-13.76 13.76s6.16 13.76 13.76 13.76c1.37 0 2.69-.2 3.94-.57 2.843-.85 5.885.365 7.368 2.935l2.228 3.857c.52.897.23 2.042-.65 2.59-4.064 2.528-8.864 3.99-14.005 3.99-14.67 0-26.56-11.892-26.56-26.56s11.892-26.56 26.56-26.56z" clip-rule="evenodd"/>
-				<path class="u1" fill="#FFF" fill-rule="evenodd" d="M316.615 414.77c0-1.06.86-1.92 1.92-1.92h4.48c3.534 0 6.4 2.866 6.4 6.4v25.92c0 3.89 3.15 7.04 7.04 7.04 3.888 0 7.04-3.15 7.04-7.04v-25.92c0-3.534 2.865-6.4 6.4-6.4h4.478c1.062 0 1.92.86 1.92 1.92v30.4c0 10.958-8.882 19.84-19.84 19.84-10.957 0-19.84-8.882-19.84-19.84v-30.4h.002z" clip-rule="evenodd"/>
-				<path class="r1" fill="#FFF" fill-rule="evenodd" d="M303.94 460.896l-12.173-14.508c7.15-2.402 12.26-8.774 12.26-16.258 0-9.544-8.31-17.28-18.56-17.28h-13.44c-3.533 0-6.4 2.865-6.4 6.4v38.4c0 3.534 2.867 6.398 6.4 6.398h4.48c1.06 0 1.92-.858 1.92-1.92v-12.57l10.242 12.205c1.215 1.45 3.01 2.285 4.9 2.285h8.9c1.627.002 2.516-1.906 1.47-3.152zM282.27 438.45h-3.84v-14.72h3.84c4.95 0 8.96 3.295 8.96 7.36s-4.01 7.36-8.96 7.36z" clip-rule="evenodd"/>
-				<path class="t1" fill="#FFF" fill-rule="evenodd" d="M222.61 419.25c0-3.534 2.865-6.4 6.4-6.4h22.72c1.06 0 1.92.86 1.92 1.92v2.56c0 3.535-2.866 6.4-6.4 6.4h-2.72v33.92c0 3.536-2.866 6.4-6.4 6.4h-4.48c-1.06 0-1.92-.858-1.92-1.92v-38.4h-7.2c-1.06 0-1.92-.858-1.92-1.92v-2.56z" clip-rule="evenodd"/>
-				<path class="s1" fill="#FFF" fill-rule="evenodd" d="M189.54 440.588c-6.574-4.434-9.122-9.046-9.122-14.938 0-8.35 7.096-13.44 17.28-13.44 4.36 0 8.453 1.148 11.992 3.158.926.526 1.247 1.71.715 2.63l-1.544 2.674c-1.465 2.54-4.473 3.762-7.293 2.957-1.23-.352-2.528-.54-3.87-.54-4.737 0-5.237 4.324-2.193 6.378l10.695 7.214c4.51 3.043 7.177 7.707 7.177 12.97 0 8.48-6.776 15.04-17.28 15.04-4.3 0-8.393-.885-12.107-2.48-3.515-1.508-4.938-5.77-3.024-9.084l1.574-2.73c.548-.947 1.775-1.245 2.698-.657 3.098 1.98 7.446 3.43 11.18 3.43 4.763 0 5.115-4.495 1.7-6.798l-8.578-5.784z" clip-rule="evenodd"/>
-				<path class="n1" fill="#FFF" fill-rule="evenodd" d="M123.396 464.05c-1.06 0-1.92-.858-1.92-1.92v-42.88c0-3.534 2.865-6.4 6.4-6.4h1.788c2.088 0 4.045 1.02 5.242 2.73l18.57 26.527V419.25c0-3.534 2.864-6.4 6.398-6.4h4.48c1.06 0 1.92.86 1.92 1.92v42.88c0 3.536-2.865 6.4-6.4 6.4h-1.787c-2.09 0-4.046-1.02-5.243-2.73l-18.57-26.526v22.857c0 3.536-2.864 6.4-6.398 6.4h-4.48z" clip-rule="evenodd"/>
-				<path class="o1" fill="#FFF" fill-rule="evenodd" d="M82.817 411.89c-14.67 0-26.56 11.892-26.56 26.56s11.89 26.562 26.56 26.562 26.56-11.892 26.56-26.56-11.89-26.56-26.56-26.56zm0 39.84c-7.335 0-13.28-5.946-13.28-13.28s5.945-13.28 13.28-13.28c7.334 0 13.28 5.946 13.28 13.28s-5.946 13.28-13.28 13.28z" clip-rule="evenodd"/>
-				<path class="c1" fill="#FFF" fill-rule="evenodd" d="M32.292 411.89c5.14 0 9.94 1.462 14.006 3.99.88.548 1.168 1.694.65 2.59l-2.228 3.857c-1.48 2.564-4.53 3.783-7.368 2.936-1.25-.372-2.57-.572-3.94-.572-7.6 0-13.76 6.16-13.76 13.76s6.16 13.76 13.76 13.76c1.37 0 2.69-.2 3.94-.57 2.842-.85 5.885.365 7.368 2.935l2.227 3.857c.52.897.23 2.042-.65 2.59-4.064 2.528-8.864 3.99-14.005 3.99-14.67 0-26.56-11.892-26.56-26.56s11.89-26.56 26.56-26.56z" clip-rule="evenodd"/>
-			</g>
-			
-		</svg>
-	</div>
-    
-    <div id="loadingIllustrationWrap" class="loadingScreenElem" hidden>        
-        
-        
-            <img id="loadingIllustration" src="loader/c3-stable-splash.svg">
-        
-	</div>
+      <nav class="view-tabs" role="tablist">
+        <button class="tab active" data-view="layout" type="button">Сцена</button>
+        <button class="tab" data-view="events" type="button">События</button>
+        <button class="tab" data-view="play" type="button">Играть</button>
+      </nav>
 
-	<div id="supportMessage"></div>
-	
-	<div id="loadingDotsWrap2" class="loadingScreenElem" hidden>
-		<div id="loadingDotsWrap">
-			<div class="dot dot1"></div>
-			<div class="dot dot2"></div>
-			<div class="dot dot3"></div>
-			<div class="dot dot4"></div>
-			<div class="dot dot5"></div>
-			<div class="dot dot6"></div>
-			<div class="dot dot7"></div>
-			<div class="dot dot8"></div>
-			<div class="dot dot9"></div>
-		</div>
-	</div>
-    
-	<div id="loadingMessage" hidden>Please wait, loading...</div>
-	
-	<noscript>
-	    <div class="noscriptcontent">
-		    <div>
-			    <h1>
-			        Game Making Software
-			    </h1>
-			    <div class="noscriptinner">
-				    <p>
-					    Construct 3 lets you <a href="https://www.construct.net/en" target="_blank" title="Create Games">make your own game</a> from your browser - no coding required! Create your first game from scratch with Construct 3's free game engine.
-				    </p>
-				    <p>
-					    Learn to build your own games with hundreds of <a href="https://www.construct.net/en/tutorials" target="_blank" title="Learn to make games">game maker tutorials</a>. Construct 3 also comes bundled with lots of templates and example game files.
-				    </p>
-				    <p>
-					    Create games rapidly and prototype new game ideas quickly. No tool lets you create games faster and easier than Construct 3.  You currently have Javascript disabled, if you want to start building your own games with Construct 3 you'll need to enable it then refresh this page!
-				    </p>
-				    <ul itemscope itemtype="http://www.schema.org/SiteNavigationElement">
-					    <li itemprop="name">
-						    <a itemprop="url" href="https://www.construct.net/en" target="_blank" title="Build your own games online">
-							    Game Making Software
-						    </a>
-					    </li>
-					    <li itemprop="name">
-						    <a itemprop="url" href="https://www.construct.net/en/make-games/games-editor" target="_blank" title="Game dev features in Construct 3">
-							    Construct 3 Features
-						    </a>
-					    </li>
-					    <li itemprop="name">
-						    <a itemprop="url" href="https://www.construct.net/en/make-games/buy-construct" target="_blank" title="Purchase Construct 3 game making software">
-							    Buy Construct 3
-						    </a>
-					    </li>
-					    <li itemprop="name">
-						    <a itemprop="url" href="https://www.construct.net/en/forum" target="_blank" title="Chat to other game makers">
-							    Game Making Community
-						    </a>
-					    </li>
-					    <li itemprop="name">
-						    <a itemprop="url" href="https://www.construct.net/en/tutorials" target="_blank" title="Learn to make games">
-							    Game Dev Tutorials
-						    </a>
-					    </li>
-					    <li itemprop="name">
-						    <a itemprop="url" href="https://www.construct.net/en/make-games/education" target="_blank" title="Game building in education and schools">
-							    Game Making in Education
-						    </a>
-					    </li>
-				    </ul>
-                    
-                    <h2>What's New in r466.2</h2>
-                    <p>Release r466.2 was published on 8 Jan, 2026</p>
-                    
-			        <p>Since the r466 release we've fixed a couple of regressions since the previous stable release, and there were a couple of other issues we wanted to sort out as well, so we're releasing a stable patch release to sort those out. These include a possible crash using the editor on mobile, and some keyboard input issues in the code editor.</p>
+      <div class="top-actions">
+        <button id="btn-new" class="ghost" type="button" title="Новый проект">Новый</button>
+        <button id="btn-save" class="ghost" type="button">Сохранить</button>
+        <button id="btn-load" class="ghost" type="button">Открыть</button>
+        <button id="btn-export" class="primary" type="button">Экспорт HTML</button>
+        <input id="file-input" type="file" accept="application/json,.kinetic.json" hidden />
+      </div>
+    </header>
 
-<p>In case you missed it, see the <a href="https://www.construct.net/en/make-games/releases/stable/r466" target="_blank" rel="noopener" title="Make your own games" class="extern">r466 release notes here</a>.</p>
+    <main class="workspace">
+      <aside class="panel left-panel" id="objects-panel">
+        <div class="panel-head">
+          <h2>Объекты</h2>
+          <button id="btn-add-type" class="icon-btn" type="button" title="Добавить тип">+</button>
+        </div>
+        <div id="object-types" class="type-list"></div>
+        <div class="panel-foot">
+          <p class="hint">Перетащите тип на сцену или кликните «Добавить на сцену».</p>
+        </div>
+      </aside>
 
-			    </div>
-		    </div>
-		    <div>
-			    <span class="jsdisabledmessage">
-				    Javascript appears to be disabled. Please enable Javascript to run Construct 3.            
-			    </span>
-		    </div>
-	    </div>
-	</noscript>
-    <a rel="me" href="https://mastodon.gamedev.place/@construct" tabindex="-1"></a>
-    
+      <section class="center-stage">
+        <div id="layout-view" class="view active">
+          <div class="stage-toolbar">
+            <label>Сцена
+              <select id="layout-select"></select>
+            </label>
+            <button id="btn-add-layout" class="ghost compact" type="button">+ Сцена</button>
+            <div class="spacer"></div>
+            <label class="check"><input id="snap-grid" type="checkbox" checked /> Сетка</label>
+            <span id="cursor-pos" class="meta">0, 0</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="editor-canvas" width="960" height="540"></canvas>
+          </div>
+        </div>
 
-<script type="application/ld+json">
-{
-    "@context": "http://schema.org",
-    "@type": "WebApplication",
-    "name": "Construct 3 - Make Your Own Games",    
-    "operatingSystem": "All",
-    "browserRequirements": "Requires Javascript and HTML5 support",    
-    "url": "https://editor.construct.net",
-    "screenshot": "https://construct-static.com/images/v1771/home/new/hero.png",
-    "description": "Create your own games with Construct 3. No download required & runs in the browser.  Used by tens of thousands of game makers world-wide.",
-    "applicationCategory": "MultimediaApplication",
-    "offers": {"@type":"AggregateOffer","offerCount":7,"offers":[{"@type":"Offer","priceCurrency":"USD","price":"129.99","availability":"InStock","url":"https://www.construct.net/en/make-games/buy-construct","itemCondition":"http://schema.org/NewCondition","additionalProperty":"Personal annually","@context":"http://schema.org"},{"@type":"Offer","priceCurrency":"USD","price":"15.99","availability":"InStock","url":"https://www.construct.net/en/make-games/buy-construct","itemCondition":"http://schema.org/NewCondition","additionalProperty":"Personal monthly","@context":"http://schema.org"},{"@type":"Offer","priceCurrency":"USD","price":"168.99","availability":"InStock","url":"https://www.construct.net/en/make-games/buy-construct","itemCondition":"http://schema.org/NewCondition","additionalProperty":"Startup Business per seat annually","@context":"http://schema.org"},{"@type":"Offer","priceCurrency":"USD","price":"468.99","availability":"InStock","url":"https://www.construct.net/en/make-games/buy-construct","itemCondition":"http://schema.org/NewCondition","additionalProperty":"Business per seat annually","@context":"http://schema.org"},{"@type":"Offer","priceCurrency":"USD","price":"9.99","availability":"InStock","url":"https://www.construct.net/en/make-games/buy-construct","itemCondition":"http://schema.org/NewCondition","additionalProperty":"Education per seat monthly","@context":"http://schema.org"},{"@type":"Offer","priceCurrency":"USD","price":"32.99","availability":"InStock","url":"https://www.construct.net/en/make-games/buy-construct","itemCondition":"http://schema.org/NewCondition","additionalProperty":"Education per seat annually","@context":"http://schema.org"},{"@type":"Offer","priceCurrency":"USD","price":"0.00","url":"https://www.construct.net/en/make-games/buy-construct","itemCondition":"http://schema.org/NewCondition","@context":"http://schema.org"}],"priceCurrency":"USD","highPrice":"468.99","lowPrice":"0.00","@context":"http://schema.org"},
-    "creator": {
-        "@type":"Organization",
-        "url" : "https://www.construct.net",
-        "name" : "Construct",
-        "logo":{
-            "@type":"ImageObject",
-            "url":"https://construct-static.com/images/v1771/r/siteicons/construct_v300.png",
-            "width":300,
-            "height":300
-        }
-    },
-    "aggregateRating": {
-        "@type": "AggregateRating",
-        "bestRating": 100,
-        "worstRating": 1,
-        "ratingCount": 18766,
-        "ratingValue": 97
-    }
-}
-</script>
+        <div id="events-view" class="view">
+          <div class="stage-toolbar">
+            <h2>Лист событий</h2>
+            <div class="spacer"></div>
+            <button id="btn-add-event" class="primary compact" type="button">+ Событие</button>
+          </div>
+          <div id="event-list" class="event-list"></div>
+        </div>
 
-	<script src="loader/analytics-init.js" defer></script>
-	<script src="loader/es2015check.js" defer></script>
-	<script src="loader/supportCheck.js" defer></script>
-	<script src="/register-root-sw.js" defer></script>
+        <div id="play-view" class="view">
+          <div class="stage-toolbar">
+            <h2>Предпросмотр</h2>
+            <div class="spacer"></div>
+            <button id="btn-restart" class="ghost compact" type="button">Заново</button>
+          </div>
+          <div class="canvas-wrap play-wrap">
+            <canvas id="play-canvas" width="960" height="540"></canvas>
+            <div id="hud" class="hud">Очки: <span id="hud-score">0</span></div>
+            <div id="play-message" class="play-message hidden"></div>
+          </div>
+          <p class="play-hint">Управление игроком: стрелки или WASD. Пробел — прыжок (если есть гравитация).</p>
+        </div>
+      </section>
 
+      <aside class="panel right-panel" id="props-panel">
+        <div class="panel-head">
+          <h2>Свойства</h2>
+        </div>
+        <div id="props-body" class="props-body">
+          <p class="empty">Выберите объект на сцене</p>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <dialog id="type-dialog">
+    <form method="dialog" id="type-form">
+      <h3>Новый тип объекта</h3>
+      <label>Имя <input name="name" required maxlength="32" placeholder="Игрок" /></label>
+      <label>Роль
+        <select name="role">
+          <option value="player">Игрок</option>
+          <option value="solid">Твёрдый</option>
+          <option value="enemy">Враг</option>
+          <option value="collect">Предмет</option>
+          <option value="goal">Цель</option>
+          <option value="sprite">Спрайт</option>
+        </select>
+      </label>
+      <label>Цвет <input name="color" type="color" value="#7CFFB2" /></label>
+      <div class="dialog-actions">
+        <button value="cancel" class="ghost" type="submit">Отмена</button>
+        <button value="ok" class="primary" type="submit">Создать</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="event-dialog">
+    <form method="dialog" id="event-form">
+      <h3>Новое событие</h3>
+      <label>Условие
+        <select name="condition">
+          <option value="on_start">При старте сцены</option>
+          <option value="every_tick">Каждый кадр</option>
+          <option value="key_down">Клавиша нажата</option>
+          <option value="collision">Столкновение</option>
+          <option value="score_gte">Очки ≥</option>
+        </select>
+      </label>
+      <label class="cond-extra" data-for="key_down">Клавиша
+        <input name="key" maxlength="16" placeholder="ArrowRight / Space / KeyW" />
+      </label>
+      <label class="cond-extra" data-for="collision">Объект A
+        <select name="typeA"></select>
+      </label>
+      <label class="cond-extra" data-for="collision">Объект B
+        <select name="typeB"></select>
+      </label>
+      <label class="cond-extra" data-for="score_gte">Порог очков
+        <input name="score" type="number" min="0" value="10" />
+      </label>
+      <label>Действие
+        <select name="action">
+          <option value="set_text">Показать сообщение</option>
+          <option value="add_score">Добавить очки</option>
+          <option value="destroy_other">Уничтожить второй объект</option>
+          <option value="restart">Перезапустить сцену</option>
+          <option value="win">Победа</option>
+          <option value="set_vel_x">Задать скорость X игроку</option>
+          <option value="set_vel_y">Задать скорость Y игроку</option>
+        </select>
+      </label>
+      <label class="act-extra" data-for="set_text">Текст
+        <input name="text" maxlength="80" placeholder="Победа!" />
+      </label>
+      <label class="act-extra" data-for="add_score">Очки
+        <input name="points" type="number" value="1" />
+      </label>
+      <label class="act-extra" data-for="set_vel_x set_vel_y">Значение
+        <input name="value" type="number" value="200" />
+      </label>
+      <div class="dialog-actions">
+        <button value="cancel" class="ghost" type="submit">Отмена</button>
+        <button value="ok" class="primary" type="submit">Добавить</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>

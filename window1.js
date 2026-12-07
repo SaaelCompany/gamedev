@@ -1,1 +1,0 @@
-window.CCG={},window.C3_IsPopupWindow=!0,window.addEventListener("unload",()=>{window.opener&&window.opener.postMessage({type:"closed"},location.origin)}),window.addImport("window-import.html",!0).then(()=>window.c3_mainLoadPromise).then(()=>{window.opener.postMessage({type:"ready"},location.origin)});
