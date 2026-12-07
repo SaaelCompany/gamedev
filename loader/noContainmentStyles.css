@@ -1,0 +1,29 @@
+/* 
+	Adding html[no-containment] before everything allows for more specific selectors.
+	This prevents the need of using '!important' which can be problematic because it
+	also overrides inline styles
+*/
+
+html[no-containment] ui-pane {
+	overflow: hidden;
+	height: auto;
+	max-height: 100%;
+}
+
+/* These panes do need a 100% height in order to use the full vertical size when there is free vertical space */
+html[no-containment] ui-pane#startPage,
+html[no-containment] ui-pane#startPage2,
+html[no-containment] ui-pane.eventSheetViewPane,
+html[no-containment] ui-pane#dataEditor,
+html[no-containment] ui-pane#tilemapBar,
+html[no-containment] ui-pane#buyNowPage {
+	height: 100%;
+}
+
+/* Event expand/collapse icons use absolute positioning, which with CSS containment take their position relative to the
+   parent conditionBlockWrap element. However without CSS containment it will find the nearest positioned ancestor, which
+   ends up taking the wrong container. To fix this set position: relative on conditionBlockWrap, so it also acts as the
+   nearest positioned ancestor when CSS containment is not supported. */
+html[no-containment] .conditionBlockWrap {
+	position: relative;
+}

@@ -1,0 +1,22 @@
+﻿{
+	"is-c3-addon": true,
+	"type": "tour",
+	"id": "startWithTimelines",
+	"version": "1.0.0.0",
+	"author": "Scirra",
+	"icon-type": "image/svg+xml",
+	"website": "https://www.construct.net",
+	"example-browser-tags": ["beginner", "animation", "recommended"],
+	"file-list": [
+		"lang/en-US.json",
+		"addon.json",
+		"icon.svg"
+	],
+	"tour-file-list": [
+		"tourLang/en-US.json",
+		"tour.json",
+		"images/piggy.png"
+	],
+	"starting-point": "start-page-only",
+	"default-ui-layout": "animation"
+}

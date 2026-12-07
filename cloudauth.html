@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="kvStorage.js"></script>
+    <script>
+        {
+            const store = new KVStorageContainer("localforage");
+            const hash = location.hash.slice(1);
+            const search = location.search.slice(1);
+
+            const query = hash || search;
+
+            function urlDecode(str) {
+                const parts = str.split('&');
+                const obj = {};
+                for (let part of parts) {
+                    part = part.split('=');
+                    obj[part[0]] = decodeURIComponent(part[1]);
+                }
+                return obj;
+            }
+
+            const tokens = urlDecode(query);
+            const state = tokens["state"] || null;
+
+            if (state === null) {
+                // Null state passed when signing out. Just close window.
+                window.close();
+            }
+            else {
+                store.set("auth_" + state, query)
+                    .catch(err => { })
+                    .then(() => window.close());
+            }
+        }
+    </script>
+    <meta name="robots" content="noindex">
+</head>
+<body>
+Redirecting...
+</body>
+</html>

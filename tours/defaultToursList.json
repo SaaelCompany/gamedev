@@ -1,0 +1,9 @@
+{
+	"tours": {
+		"beginnersGuide":		{		"productTypes": "games"		},
+		"makeAPlatformGame":	{		"productTypes": "games"		},
+		"startWithTimelines":	{		"productTypes": "all"		},
+		"startWithJs":			{		"productTypes": "all"		},
+		"startWithTs":			{		"productTypes": "all"		}
+	}
+}
