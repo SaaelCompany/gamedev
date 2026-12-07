@@ -176,8 +176,9 @@ button {
 
 .workspace {
   display: grid;
-  grid-template-columns: 240px 1fr 280px;
+  grid-template-columns: 240px minmax(0, 1fr) minmax(220px, 280px);
   min-height: 0;
+  overflow: hidden;
 }
 
 .panel {
@@ -186,10 +187,12 @@ button {
   display: flex;
   flex-direction: column;
   min-height: 0;
+  min-width: 0;
 }
 .right-panel {
   border-right: 0;
   border-left: 1px solid var(--line);
+  overflow: hidden;
 }
 .panel-head {
   display: flex;
@@ -345,17 +348,26 @@ button {
   display: flex;
   flex-direction: column;
   gap: 0.7rem;
+  min-width: 0;
 }
 .props-body label {
   display: grid;
   gap: 0.3rem;
   font-size: 0.82rem;
   color: var(--muted);
+  min-width: 0;
+}
+.props-body input,
+.props-body select {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
 }
 .props-body .row {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0.5rem;
+  min-width: 0;
 }
 .danger {
   background: rgba(255,107,107,0.12);

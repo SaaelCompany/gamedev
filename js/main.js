@@ -404,6 +404,7 @@ function wireUi() {
     els.eventForm.key.value = "Space";
     els.eventForm.points.value = "1";
     els.eventForm.value.value = "200";
+    els.eventForm.text.value = "Привет!";
     syncEventDialogFields();
     els.eventDialog.showModal();
   });

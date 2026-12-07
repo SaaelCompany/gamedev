@@ -124,6 +124,7 @@ export class GameRuntime {
         if (extra.other) extra.other.dead = true;
         break;
       case "set_text":
+        if (this.won) break;
         this.message = action.text || "";
         this.messageTimer = 2.2;
         this.updateHud();
@@ -235,7 +236,7 @@ export class GameRuntime {
     }
 
     this.entities = this.entities.filter((e) => !e.dead);
-    this.runEvents("tick");
+    if (!this.won) this.runEvents("tick");
   }
 
   draw() {

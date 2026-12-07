@@ -50,7 +50,7 @@ function apply(action, extra={}){
   if(!action) return;
   if(action.type==='add_score'){ score += Number(action.points||1); scoreEl.textContent=String(score); }
   if(action.type==='destroy_other' && extra.other) extra.other.dead=true;
-  if(action.type==='set_text') setMsg(action.text||'', false);
+  if(action.type==='set_text'){ if(!won) setMsg(action.text||'', false); }
   if(action.type==='restart') boot();
   if(action.type==='win'){ won=true; setMsg(action.text||'Победа!', true); }
   if(action.type==='set_vel_x'){ const p=entities.find(e=>e.role==='player'&&!e.dead); if(p) p.vx=Number(action.value||0); }
@@ -99,7 +99,7 @@ function loop(now){
       }
     }
     entities = entities.filter(e=>!e.dead);
-    run('tick');
+    if(!won) run('tick');
   }
   ctx.clearRect(0,0,canvas.width,canvas.height);
   ctx.fillStyle=layout.background||'#143047'; ctx.fillRect(0,0,layout.width,layout.height);
